@@ -16,7 +16,7 @@ def QuantumCoinflip(repitions):
     circuit.append(cirq.H(qubit))
     circuit.append(cirq.measure(qubit))
     sim = cirq.Simulator()
-    output = sim.run(circuit, repetitions=repititons)
+    output = sim.run(circuit, repetitions=repitions)
     print(circuit)
     output
     return output 
